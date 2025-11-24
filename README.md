@@ -1,2 +1,2 @@
 # hello-mam
-my first repository on Github
+i am happy
